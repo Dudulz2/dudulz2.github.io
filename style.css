@@ -895,15 +895,43 @@ button, a {
   font-size: .78rem;
 }
 
-.reveal {
-  opacity: 0;
-  transform: translateY(22px);
-  transition: opacity .65s ease, transform .65s ease;
+.reveal.visible {
+  animation: reveal-in .45s ease-out;
 }
 
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
+.reveal:focus-within {
+  animation: none;
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: .5;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 4px;
+}
+
+.project-details {
+  margin-top: 16px;
+}
+
+.project-details summary {
+  color: var(--primary);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.project-details p {
+  margin: 10px 0 0;
 }
 
 @media (max-width: 980px) {
@@ -1056,10 +1084,6 @@ button, a {
     transition: none !important;
   }
 
-  .reveal {
-    opacity: 1;
-    transform: none;
-  }
 }
 
 
