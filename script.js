@@ -8,23 +8,40 @@ const navLinks = [...document.querySelectorAll(".nav a")];
 const sections = [...document.querySelectorAll("main section[id]")];
 const filterButtons = [...document.querySelectorAll(".filter-btn")];
 const projectCards = [...document.querySelectorAll(".project-card")];
-const emailLink = document.getElementById("emailLink");
 
 // Ano automático
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Tema
-const savedTheme = localStorage.getItem("portfolio-theme");
+function readTheme() {
+  try {
+    return localStorage.getItem("portfolio-theme");
+  } catch {
+    return null;
+  }
+}
+
+function storeTheme(theme) {
+  try {
+    localStorage.setItem("portfolio-theme", theme);
+  } catch {
+    // O tema continua ativo nesta página.
+  }
+}
+
+const savedTheme = readTheme();
 if (savedTheme === "light") {
   body.classList.add("light");
   themeIcon.textContent = "☀";
+  themeToggle.setAttribute("aria-pressed", "true");
 }
 
 themeToggle.addEventListener("click", () => {
   body.classList.toggle("light");
   const isLight = body.classList.contains("light");
   themeIcon.textContent = isLight ? "☀" : "☾";
-  localStorage.setItem("portfolio-theme", isLight ? "light" : "dark");
+  themeToggle.setAttribute("aria-pressed", String(isLight));
+  storeTheme(isLight ? "light" : "dark");
 });
 
 // Menu mobile
@@ -73,8 +90,11 @@ sections.forEach(section => sectionObserver.observe(section));
 // Filtro de projetos
 filterButtons.forEach(button => {
   button.addEventListener("click", () => {
-    filterButtons.forEach(btn => btn.classList.remove("active"));
-    button.classList.add("active");
+    filterButtons.forEach(btn => {
+      const selected = btn === button;
+      btn.classList.toggle("active", selected);
+      btn.setAttribute("aria-pressed", String(selected));
+    });
 
     const filter = button.dataset.filter;
 
