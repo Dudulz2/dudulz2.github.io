@@ -19,11 +19,11 @@
         <span>Luiz Eduardo</span>
       </a>
 
-      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <button class="menu-toggle" aria-label="Menu principal" aria-controls="site-nav" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
 
-      <nav class="nav" aria-label="Navegação principal">
+      <nav id="site-nav" class="nav" aria-label="Navegação principal">
         <a href="#sobre">Sobre</a>
         <a href="#habilidades">Habilidades</a>
         <a href="#projetos">Projetos</a>
@@ -31,7 +31,7 @@
         <a href="#contato">Contato</a>
       </nav>
 
-      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+      <button class="theme-toggle" id="themeToggle" aria-label="Tema claro" aria-pressed="false">
         <span class="theme-icon">☾</span>
       </button>
     </div>
@@ -41,14 +41,14 @@
     <section class="hero section" id="inicio">
       <div class="container hero-grid">
         <div class="hero-copy reveal">
-          <span class="eyebrow">Ciência da Computação • Tecnologia • Desenvolvimento</span>
+          <span class="eyebrow">Estudante de Ciência da Computação</span>
           <h1>
             Olá, eu sou
             <span class="gradient-text">Luiz Eduardo.</span>
           </h1>
           <p class="hero-description">
-            Desenvolvo soluções práticas com tecnologia, unindo programação,
-            automação, suporte técnico e análise de problemas reais.
+            Desenvolvo aplicações desktop e ferramentas de automação para organizar
+            dados, acompanhar operações e reduzir tarefas manuais.
           </p>
 
           <div class="hero-actions">
@@ -56,11 +56,6 @@
             <a class="btn btn-secondary" href="#contato">Entrar em contato</a>
           </div>
 
-          <div class="quick-info">
-            <span><strong>Foco:</strong> Desenvolvimento e TI</span>
-            <span><strong>Formação:</strong> Ciência da Computação</span>
-            <span><strong>Perfil:</strong> Projetos práticos e aprendizado contínuo</span>
-          </div>
         </div>
 
         <div class="hero-card reveal">
@@ -208,13 +203,13 @@
         <div class="section-heading project-heading reveal">
           <div>
             <span class="section-kicker">03 / Projetos</span>
-            <h2>Projetos que representam minha evolução.</h2>
+            <h2>Projetos de desenvolvimento e automação</h2>
           </div>
           <div class="project-filter" aria-label="Filtros de projetos">
-            <button class="filter-btn active" data-filter="all">Todos</button>
-            <button class="filter-btn" data-filter="desktop">Desktop</button>
-            <button class="filter-btn" data-filter="web">Web</button>
-            <button class="filter-btn" data-filter="mobile">Mobile</button>
+            <button class="filter-btn active" aria-pressed="true" data-filter="all">Todos</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="desktop">Desktop</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="web">Web</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="mobile">Mobile</button>
           </div>
         </div>
 
@@ -236,10 +231,8 @@
               </div>
               <h3>Radar de Fluxo — Turbo Diesel</h3>
               <p>
-                Sistema inteligente para gerenciamento e orquestração dinâmica
-                de ordens de serviço, com dashboard, gargalos, prioridades,
-                análise de atrasos, simulação, previsão de prazos e recursos
-                experimentais de Machine Learning.
+                Dashboard para acompanhar ordens de serviço em uma operação de
+                manutenção diesel, identificar gargalos e priorizar trabalhos atrasados.
               </p>
               <div class="tag-list compact">
                 <span>Python</span>
@@ -248,6 +241,10 @@
                 <span>PCP</span>
                 <span>FluxIA</span>
               </div>
+              <details class="project-details">
+                <summary>Como funciona o Radar de Fluxo</summary>
+                <p>O painel reúne prioridades e atrasos. A simulação ajuda a explorar cenários de operação, e o módulo experimental usa aprendizado de máquina para estimar prazos.</p>
+              </details>
             </div>
           </article>
 
@@ -347,6 +344,7 @@
             <div class="project-content">
               <div class="project-topline">
                 <span>Flutter • Dart</span>
+                <span>Conceito</span>
               </div>
               <h3>MultiPDF</h3>
               <p>
