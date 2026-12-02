@@ -4,18 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Portfólio profissional de Luiz Eduardo Seabra Pereira — Ciência da Computação, desenvolvimento de software, suporte técnico, redes e tecnologia." />
-  <meta name="theme-color" content="#0b1220" />
+  <meta name="theme-color" content="#161819" />
   <title>Luiz Eduardo | Portfólio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-  <div class="background-grid"></div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#inicio" aria-label="Ir para o início">
-        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-mark" aria-hidden="true">LE</span>
         <span>Luiz Eduardo</span>
       </a>
 
@@ -24,9 +24,9 @@
       </button>
 
       <nav id="site-nav" class="nav" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
         <a href="#sobre">Sobre</a>
         <a href="#habilidades">Habilidades</a>
-        <a href="#projetos">Projetos</a>
         <a href="#formacao">Formação</a>
         <a href="#contato">Contato</a>
       </nav>
@@ -37,164 +37,30 @@
     </div>
   </header>
 
-  <main>
-    <section class="hero section" id="inicio">
+  <main id="conteudo">
+    <section class="hero section" id="inicio" aria-labelledby="hero-title">
       <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <span class="eyebrow">Estudante de Ciência da Computação</span>
-          <h1>
-            Olá, eu sou
-            <span class="gradient-text">Luiz Eduardo.</span>
-          </h1>
+        <div class="hero-copy">
+          <p class="eyebrow">Desenvolvimento de software e automação</p>
+          <h1 id="hero-title">Luiz<br>Eduardo<span aria-hidden="true">.</span></h1>
           <p class="hero-description">
-            Desenvolvo aplicações desktop e ferramentas de automação para organizar
-            dados, acompanhar operações e reduzir tarefas manuais.
+            Estudante de Ciência da Computação. Desenvolvo aplicações desktop, web e mobile
+            para organizar dados e reduzir tarefas manuais.
           </p>
-
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projetos">Ver projetos</a>
-            <a class="btn btn-secondary" href="#contato">Entrar em contato</a>
-          </div>
-
-        </div>
-
-        <div class="hero-card reveal">
-          <div class="profile-shell">
-            <div class="profile-photo">
-              <img src="perfil.jpg" alt="Foto profissional de Luiz Eduardo Seabra Pereira">
-            </div>
-
-            <div class="status-pill">
-              <span class="status-dot"></span>
-              Aberto a oportunidades
-            </div>
-
-            <div class="mini-stack">
-              <span>Python</span>
-              <span>JavaScript</span>
-              <span>Node.js</span>
-              <span>Electron</span>
-              <span>Redes</span>
-            </div>
+            <a class="btn btn-primary" href="#projetos">Explorar projetos <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-secondary" href="#contato">Entrar em contato <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-      </div>
-
-      <a class="scroll-indicator" href="#sobre" aria-label="Continuar para a seção sobre">
-        <span></span>
-      </a>
-    </section>
-
-    <section class="section" id="sobre">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="section-kicker">01 / Sobre</span>
-          <h2>Transformando ideias em soluções funcionais.</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-text card reveal">
-            <p>
-              Sou estudante de <strong>Ciência da Computação</strong> e tenho interesse
-              em desenvolvimento de software, suporte técnico, redes, cibersegurança,
-              automação e inteligência artificial.
-            </p>
-            <p>
-              Gosto de aprender construindo. Meus projetos surgem da tentativa de
-              resolver problemas reais, desde sistemas de gerenciamento e análise
-              de fluxo até aplicações desktop, comunicação em tempo real e
-              processamento de arquivos.
-            </p>
-            <p>
-              Meu objetivo é evoluir profissionalmente em tecnologia, participando
-              de projetos nos quais eu possa aplicar programação, raciocínio lógico,
-              organização e resolução de problemas.
-            </p>
+        <figure class="profile">
+          <div class="profile-photo">
+            <img src="perfil.jpg" alt="Retrato de Luiz Eduardo Seabra Pereira" fetchpriority="high">
           </div>
-
-          <div class="stats-grid reveal">
-            <div class="stat-card">
-              <strong>8</strong>
-              <span>Projetos em destaque</span>
-            </div>
-            <div class="stat-card">
-              <strong>10+</strong>
-              <span>Tecnologias e áreas estudadas</span>
-            </div>
-            <div class="stat-card">
-              <strong>2029</strong>
-              <span>Previsão de conclusão da graduação</span>
-            </div>
-            <div class="stat-card">
-              <strong>TI</strong>
-              <span>Desenvolvimento, suporte e infraestrutura</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt-section" id="habilidades">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="section-kicker">02 / Habilidades</span>
-          <h2>Conhecimentos que utilizo nos meus projetos.</h2>
-        </div>
-
-        <div class="skills-grid">
-          <article class="skill-card reveal">
-            <div class="skill-icon">⌨</div>
-            <h3>Desenvolvimento</h3>
-            <div class="tag-list">
-              <span>Python</span>
-              <span>JavaScript</span>
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>Node.js</span>
-              <span>Electron</span>
-              <span>Flutter</span>
-              <span>Dart</span>
-            </div>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-icon">⚙</div>
-            <h3>Automação & Dados</h3>
-            <div class="tag-list">
-              <span>Pandas</span>
-              <span>Excel</span>
-              <span>Flask</span>
-              <span>Tkinter</span>
-              <span>Machine Learning</span>
-              <span>Dashboards</span>
-            </div>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-icon">◫</div>
-            <h3>Infraestrutura</h3>
-            <div class="tag-list">
-              <span>Redes</span>
-              <span>Endpoint</span>
-              <span>Suporte técnico</span>
-              <span>Manutenção de PCs</span>
-              <span>Eletrônica</span>
-              <span>Cibersegurança</span>
-            </div>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-icon">↗</div>
-            <h3>Competências</h3>
-            <div class="tag-list">
-              <span>Resolução de problemas</span>
-              <span>Organização</span>
-              <span>Aprendizado contínuo</span>
-              <span>Documentação</span>
-              <span>PCP</span>
-            </div>
-          </article>
-        </div>
+          <figcaption class="profile-caption">
+            <span class="status-dot" aria-hidden="true"></span>
+            Aberto a oportunidades
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -202,10 +68,9 @@
       <div class="container">
         <div class="section-heading project-heading reveal">
           <div>
-            <span class="section-kicker">03 / Projetos</span>
-            <h2>Projetos de desenvolvimento e automação</h2>
+            <h2>Projetos</h2>
           </div>
-          <div class="project-filter" aria-label="Filtros de projetos">
+          <div class="project-filter" role="group" aria-label="Filtros de projetos">
             <button class="filter-btn active" aria-pressed="true" data-filter="all">Todos</button>
             <button class="filter-btn" aria-pressed="false" data-filter="desktop">Desktop</button>
             <button class="filter-btn" aria-pressed="false" data-filter="web">Web</button>
@@ -217,13 +82,13 @@
 
           <article class="project-card featured reveal" id="pdflex" data-category="mobile">
             <figure class="project-gallery">
-              <a href="assets/portfolio/pdflex-telas.webp">
-                <img src="assets/portfolio/pdflex-telas.webp" width="990" height="702" alt="Três telas do PDFlex: início, catálogo de ferramentas e revisão de páginas" decoding="async">
+              <a href="assets/portfolio/pdflex-telas.webp" aria-label="Ampliar capturas do PDFlex">
+                <img src="assets/portfolio/pdflex-telas.webp" width="990" height="702" alt="Três telas do PDFlex: início, catálogo de ferramentas e revisão de páginas" loading="lazy" decoding="async">
               </a>
-              <figcaption>Telas do PDFlex no Android</figcaption>
+              <figcaption>Telas do PDFlex no Android <span aria-hidden="true">↗</span></figcaption>
             </figure>
             <div class="project-content">
-              <div class="project-topline"><span>Flutter • Dart</span><span>Aplicativo Android</span></div>
+              <div class="project-topline"><span>Aplicativo Android</span><span>Flutter · Dart</span></div>
               <h3>PDFlex</h3>
               <p>Aplicativo para digitalizar, converter e editar PDFs no Android. O fluxo de fotos permite revisar e ajustar cada página antes de gerar o arquivo.</p>
               <div class="tag-list compact"><span>Digitalização</span><span>OCR</span><span>Edição de PDF</span></div>
@@ -235,11 +100,11 @@
           </article>
 
           <article class="project-card featured reveal" id="radar-de-fluxo" data-category="desktop">
-            <div class="project-visual visual-radar">
-              <div class="visual-content">
-                <span class="visual-badge">Sistema de gestão</span>
-                <h3>Radar de Fluxo</h3>
-                <p>Turbo Diesel</p>
+            <div class="radar-visual" role="img" aria-label="Etapas do Radar de Fluxo: receber ordens de serviço, identificar gargalos e priorizar trabalhos">
+              <div class="radar-flow" aria-hidden="true">
+                <span>Ordens de serviço</span>
+                <span>Identificação de gargalos</span>
+                <span>Priorização</span>
               </div>
             </div>
             <div class="project-content">
@@ -267,19 +132,14 @@
           </article>
 
           <article class="project-card reveal" id="revitalis" data-category="desktop">
-            <div class="project-visual visual-revitalis">
-              <img class="project-logo" src="assets/portfolio/revitalis.png" width="96" height="96" alt="" loading="lazy" decoding="async">
-              <div class="visual-content">
-                <span class="visual-badge">Desktop</span>
-                <h3>Revitalis</h3>
-                <p>Gestão para clínica</p>
-              </div>
-            </div>
             <div class="project-content">
-              <div class="project-topline">
-                <span>Python • Excel</span>
+              <div class="project-card-heading">
+                <div>
+                  <p class="project-domain">Saúde</p>
+                  <h3>Revitalis</h3>
+                </div>
+                <img class="project-logo" src="assets/portfolio/revitalis.png" width="96" height="96" alt="" loading="lazy" decoding="async">
               </div>
-              <h3>Revitalis</h3>
               <p>
                 Agenda desktop de clínica para cadastrar, consultar e remover horários.
                 A interface valida os campos e salva os agendamentos em uma planilha Excel.
@@ -299,19 +159,14 @@
           </article>
 
           <article class="project-card reveal" id="tropa-da-lan" data-category="desktop web">
-            <div class="project-visual visual-tropa">
-              <img class="project-logo" src="assets/portfolio/tropa-da-lan.png" width="96" height="96" alt="" loading="lazy" decoding="async">
-              <div class="visual-content">
-                <span class="visual-badge">Comunicação</span>
-                <h3>Tropa da Lan</h3>
-                <p>Chat, voz e transmissão</p>
-              </div>
-            </div>
             <div class="project-content">
-              <div class="project-topline">
-                <span>Electron • WebRTC</span>
+              <div class="project-card-heading">
+                <div>
+                  <p class="project-domain">Comunicação</p>
+                  <h3>Tropa da Lan</h3>
+                </div>
+                <img class="project-logo" src="assets/portfolio/tropa-da-lan.png" width="96" height="96" alt="" loading="lazy" decoding="async">
               </div>
-              <h3>Tropa da Lan</h3>
               <p>
                 Plataforma de comunicação com servidores e canais, chat, voz, vídeo e compartilhamento de tela. Tem versão desktop e uma versão web instalável.
               </p>
@@ -330,17 +185,8 @@
           </article>
 
           <article class="project-card reveal" id="ai-enhancer" data-category="web">
-            <div class="project-visual visual-ai">
-              <div class="visual-content">
-                <span class="visual-badge">Web</span>
-                <h3>AI Enhancer</h3>
-                <p>Processamento de imagens</p>
-              </div>
-            </div>
             <div class="project-content">
-              <div class="project-topline">
-                <span>Flask • Frontend</span>
-              </div>
+              <div class="project-topline"><span>Processamento de imagens</span></div>
               <h3>AI Enhancer</h3>
               <p>
                 Aplicação web para upload e processamento de imagens, com
@@ -357,9 +203,6 @@
           </article>
 
           <article class="project-card reveal" id="agenda-barbearia" data-category="web">
-            <div class="project-visual visual-archive" aria-hidden="true">
-              <div class="visual-content"><span class="visual-badge">Agendamento</span><p class="project-cover-title">Agenda de Barbearia</p></div>
-            </div>
             <div class="project-content">
               <div class="project-topline"><span>React • TypeScript</span><span>Protótipo</span></div>
               <h3>Agenda de Barbearia</h3>
@@ -373,9 +216,6 @@
           </article>
 
           <article class="project-card reveal" id="interface-tkinter" data-category="desktop">
-            <div class="project-visual visual-archive" aria-hidden="true">
-              <div class="visual-content"><span class="visual-badge">Ferramenta desktop</span><p class="project-cover-title">Interface de Automação</p></div>
-            </div>
             <div class="project-content">
               <div class="project-topline"><span>Python • Tkinter</span><span>Protótipo</span></div>
               <h3>Interface de Automação</h3>
@@ -390,9 +230,6 @@
           </article>
 
           <article class="project-card reveal" id="plataforma-musical" data-category="web">
-            <div class="project-visual visual-archive" aria-hidden="true">
-              <div class="visual-content"><span class="visual-badge">Distribuição digital</span><p class="project-cover-title">Plataforma de Música Digital</p></div>
-            </div>
             <div class="project-content">
               <div class="project-topline"><span>React • Supabase</span><span>Planejamento</span></div>
               <h3>Plataforma de Música Digital</h3>
@@ -409,11 +246,94 @@
       </div>
     </section>
 
+    <section class="section" id="sobre">
+      <div class="container about-grid">
+        <div class="section-heading reveal">
+          <h2>Sobre mim</h2>
+        </div>
+
+        <div class="about-text reveal">
+          <p>
+            Sou estudante de <strong>Ciência da Computação</strong> e tenho interesse
+            em desenvolvimento de software, suporte técnico, redes, cibersegurança,
+            automação e inteligência artificial.
+          </p>
+          <p>
+            Gosto de aprender construindo. Já explorei sistemas de gestão, análise de fluxo,
+            comunicação em tempo real e processamento de documentos.
+          </p>
+          <p>
+            Meu objetivo é evoluir profissionalmente em tecnologia, participando
+            de projetos nos quais eu possa aplicar programação, raciocínio lógico,
+            organização e resolução de problemas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="habilidades">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Habilidades</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Desenvolvimento</h3>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Node.js</span>
+              <span>Electron</span>
+              <span>Flutter</span>
+              <span>Dart</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Automação & Dados</h3>
+            <div class="tag-list">
+              <span>Pandas</span>
+              <span>Excel</span>
+              <span>Flask</span>
+              <span>Tkinter</span>
+              <span>Machine Learning</span>
+              <span>Dashboards</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Infraestrutura</h3>
+            <div class="tag-list">
+              <span>Redes</span>
+              <span>Endpoint</span>
+              <span>Suporte técnico</span>
+              <span>Manutenção de PCs</span>
+              <span>Eletrônica</span>
+              <span>Cibersegurança</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Competências</h3>
+            <div class="tag-list">
+              <span>Resolução de problemas</span>
+              <span>Organização</span>
+              <span>Aprendizado contínuo</span>
+              <span>Documentação</span>
+              <span>PCP</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section alt-section" id="formacao">
       <div class="container">
         <div class="section-heading reveal">
-          <span class="section-kicker">04 / Formação</span>
-          <h2>Formação acadêmica e aprendizado complementar.</h2>
+          <h2>Formação</h2>
         </div>
 
         <div class="education-grid">
@@ -459,11 +379,9 @@
     <section class="section contact-section" id="contato">
       <div class="container">
         <div class="contact-card reveal">
-          <span class="section-kicker">05 / Contato</span>
-          <h2>Vamos construir algo interessante?</h2>
+          <h2>Contato</h2>
           <p>
-            Estou desenvolvendo minha carreira em tecnologia e aberto a
-            oportunidades, projetos e conexões profissionais.
+            Disponível para conversar sobre oportunidades e projetos em tecnologia.
           </p>
 
           <div class="contact-actions social-actions">
@@ -514,7 +432,7 @@
   <footer class="footer">
     <div class="container footer-content">
       <span>© <span id="year"></span> Luiz Eduardo Seabra Pereira</span>
-      <span>Desenvolvido como portfólio profissional.</span>
+      <a href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
 

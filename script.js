@@ -1,5 +1,4 @@
 const body = document.body;
-const header = document.querySelector(".site-header");
 const themeToggle = document.getElementById("themeToggle");
 const themeIcon = themeToggle.querySelector(".theme-icon");
 const menuToggle = document.querySelector(".menu-toggle");
@@ -57,11 +56,6 @@ navLinks.forEach(link => {
   });
 });
 
-// Header ao rolar
-window.addEventListener("scroll", () => {
-  header.classList.toggle("scrolled", window.scrollY > 20);
-});
-
 // Animação de entrada
 const revealObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {
@@ -75,17 +69,34 @@ const revealObserver = new IntersectionObserver(entries => {
 document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
 
 // Seção ativa no menu
-const sectionObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      navLinks.forEach(link => link.classList.remove("active"));
-      const active = document.querySelector(`.nav a[href="#${entry.target.id}"]`);
-      if (active) active.classList.add("active");
+let activeSectionId;
+
+function updateActiveSection() {
+  const readingLine = Math.min(window.innerHeight * 0.3, 160);
+  let sectionId = sections[0].id;
+
+  for (const section of sections) {
+    if (section.getBoundingClientRect().top > readingLine) break;
+    sectionId = section.id;
+  }
+
+  if (sectionId === activeSectionId) return;
+  activeSectionId = sectionId;
+
+  navLinks.forEach(link => {
+    const active = link.hash === "#" + sectionId;
+    link.classList.toggle("active", active);
+    if (active) {
+      link.setAttribute("aria-current", "location");
+    } else {
+      link.removeAttribute("aria-current");
     }
   });
-}, { rootMargin: "-42% 0px -48% 0px" });
+}
 
-sections.forEach(section => sectionObserver.observe(section));
+window.addEventListener("scroll", updateActiveSection, { passive: true });
+window.addEventListener("resize", updateActiveSection);
+updateActiveSection();
 
 // Filtro de projetos
 filterButtons.forEach(button => {
