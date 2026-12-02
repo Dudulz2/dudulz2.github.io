@@ -114,7 +114,7 @@
 
           <div class="stats-grid reveal">
             <div class="stat-card">
-              <strong>5+</strong>
+              <strong>8</strong>
               <span>Projetos em destaque</span>
             </div>
             <div class="stat-card">
@@ -215,8 +215,26 @@
 
         <div class="projects-grid">
 
-          <article class="project-card featured reveal" data-category="desktop">
-            <div class="project-number">01</div>
+          <article class="project-card featured reveal" id="pdflex" data-category="mobile">
+            <figure class="project-gallery">
+              <a href="assets/portfolio/pdflex-telas.webp">
+                <img src="assets/portfolio/pdflex-telas.webp" width="990" height="702" alt="Três telas do PDFlex: início, catálogo de ferramentas e revisão de páginas" decoding="async">
+              </a>
+              <figcaption>Telas do PDFlex no Android</figcaption>
+            </figure>
+            <div class="project-content">
+              <div class="project-topline"><span>Flutter • Dart</span><span>Aplicativo Android</span></div>
+              <h3>PDFlex</h3>
+              <p>Aplicativo para digitalizar, converter e editar PDFs no Android. O fluxo de fotos permite revisar e ajustar cada página antes de gerar o arquivo.</p>
+              <div class="tag-list compact"><span>Digitalização</span><span>OCR</span><span>Edição de PDF</span></div>
+              <details class="project-details">
+                <summary>Ferramentas e fluxo de uso</summary>
+                <p>Selecione ou digitalize fotos, revise as páginas em tela cheia e gere o PDF no aparelho. O app também oferece OCR, compressão, união de PDFs e conversão de arquivos Office.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card featured reveal" id="radar-de-fluxo" data-category="desktop">
             <div class="project-visual visual-radar">
               <div class="visual-content">
                 <span class="visual-badge">Sistema de gestão</span>
@@ -248,9 +266,9 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-category="desktop">
-            <div class="project-number">02</div>
+          <article class="project-card reveal" id="revitalis" data-category="desktop">
             <div class="project-visual visual-revitalis">
+              <img class="project-logo" src="assets/portfolio/revitalis.png" width="96" height="96" alt="" loading="lazy" decoding="async">
               <div class="visual-content">
                 <span class="visual-badge">Desktop</span>
                 <h3>Revitalis</h3>
@@ -263,9 +281,8 @@
               </div>
               <h3>Revitalis</h3>
               <p>
-                Aplicação desktop para leitura, edição e gerenciamento de
-                planilhas de uma clínica, incluindo backups, impressão,
-                autenticação e organização de dados.
+                Agenda desktop de clínica para cadastrar, consultar e remover horários.
+                A interface valida os campos e salva os agendamentos em uma planilha Excel.
               </p>
               <div class="tag-list compact">
                 <span>Python</span>
@@ -273,12 +290,17 @@
                 <span>Pandas</span>
                 <span>Excel</span>
               </div>
+              <details class="project-details">
+                <summary>Como a agenda funciona</summary>
+                <p>O formulário valida nome, data, horário e telefone. A tabela mostra os agendamentos armazenados na planilha.</p>
+              </details>
+              <a class="project-link" href="https://github.com/Dudulz2/agenda-clinica">Ver agenda no GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <article class="project-card reveal" data-category="desktop web">
-            <div class="project-number">03</div>
+          <article class="project-card reveal" id="tropa-da-lan" data-category="desktop web">
             <div class="project-visual visual-tropa">
+              <img class="project-logo" src="assets/portfolio/tropa-da-lan.png" width="96" height="96" alt="" loading="lazy" decoding="async">
               <div class="visual-content">
                 <span class="visual-badge">Comunicação</span>
                 <h3>Tropa da Lan</h3>
@@ -291,21 +313,23 @@
               </div>
               <h3>Tropa da Lan</h3>
               <p>
-                Plataforma desktop de comunicação com servidores, canais,
-                chat, voz, perfis personalizados e compartilhamento de tela,
-                explorando tecnologias de comunicação em tempo real.
+                Plataforma de comunicação com servidores e canais, chat, voz, vídeo e compartilhamento de tela. Tem versão desktop e uma versão web instalável.
               </p>
               <div class="tag-list compact">
                 <span>Electron</span>
                 <span>Node.js</span>
                 <span>WebRTC</span>
-                <span>JavaScript</span>
+                <span>PWA</span>
               </div>
+              <details class="project-details">
+                <summary>O que tem na versão web</summary>
+                <p>A interface reúne mensagens diretas, busca no canal, mensagens fixadas e controles de voz como push-to-talk.</p>
+              </details>
+              <a class="project-link" href="https://github.com/Dudulz2/tropa-da-lan-web">Ver versão web no GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <article class="project-card reveal" data-category="web">
-            <div class="project-number">04</div>
+          <article class="project-card reveal" id="ai-enhancer" data-category="web">
             <div class="project-visual visual-ai">
               <div class="visual-content">
                 <span class="visual-badge">Web</span>
@@ -332,32 +356,52 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-category="mobile">
-            <div class="project-number">05</div>
-            <div class="project-visual visual-pdf">
-              <div class="visual-content">
-                <span class="visual-badge">Mobile</span>
-                <h3>MultiPDF</h3>
-                <p>Documentos em um só app</p>
-              </div>
+          <article class="project-card reveal" id="agenda-barbearia" data-category="web">
+            <div class="project-visual visual-archive" aria-hidden="true">
+              <div class="visual-content"><span class="visual-badge">Agendamento</span><p class="project-cover-title">Agenda de Barbearia</p></div>
             </div>
             <div class="project-content">
-              <div class="project-topline">
-                <span>Flutter • Dart</span>
-                <span>Conceito</span>
-              </div>
-              <h3>MultiPDF</h3>
-              <p>
-                Conceito de aplicativo para converter, organizar, editar,
-                escrever, assinar e manipular arquivos PDF em uma única
-                interface.
-              </p>
-              <div class="tag-list compact">
-                <span>Flutter</span>
-                <span>Dart</span>
-                <span>PDF</span>
-                <span>Mobile</span>
-              </div>
+              <div class="project-topline"><span>React • TypeScript</span><span>Protótipo</span></div>
+              <h3>Agenda de Barbearia</h3>
+              <p>Protótipo web com painel para filtrar agendamentos e marcar atendimentos como concluídos ou cancelados.</p>
+              <div class="tag-list compact"><span>React</span><span>Vite</span><span>Tailwind CSS</span></div>
+              <details class="project-details">
+                <summary>Como funciona o painel</summary>
+                <p>A interface demonstra estados dos horários com dados simulados. O painel separa atendimentos agendados, concluídos e cancelados.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card reveal" id="interface-tkinter" data-category="desktop">
+            <div class="project-visual visual-archive" aria-hidden="true">
+              <div class="visual-content"><span class="visual-badge">Ferramenta desktop</span><p class="project-cover-title">Interface de Automação</p></div>
+            </div>
+            <div class="project-content">
+              <div class="project-topline"><span>Python • Tkinter</span><span>Protótipo</span></div>
+              <h3>Interface de Automação</h3>
+              <p>Interface para testar ações de automação desktop, com barra de progresso, histórico de execução e alternância de tema.</p>
+              <div class="tag-list compact"><span>Python</span><span>Tkinter</span><span>Threading</span></div>
+              <details class="project-details">
+                <summary>O que o protótipo demonstra</summary>
+                <p>O fluxo de backup escreve um arquivo de exemplo na pasta escolhida. Uma thread executa a tarefa demonstrativa para explorar a atualização de progresso.</p>
+              </details>
+              <a class="project-link" href="https://github.com/Dudulz2/interface_pytho">Ver protótipo no GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" id="plataforma-musical" data-category="web">
+            <div class="project-visual visual-archive" aria-hidden="true">
+              <div class="visual-content"><span class="visual-badge">Distribuição digital</span><p class="project-cover-title">Plataforma de Música Digital</p></div>
+            </div>
+            <div class="project-content">
+              <div class="project-topline"><span>React • Supabase</span><span>Planejamento</span></div>
+              <h3>Plataforma de Música Digital</h3>
+              <p>Proposta de plataforma para organizar um acervo musical e distribuir faixas e coletâneas por venda avulsa ou assinatura.</p>
+              <div class="tag-list compact"><span>Catálogo</span><span>Assinaturas</span><span>Google Drive</span></div>
+              <details class="project-details">
+                <summary>Escopo planejado</summary>
+                <p>O plano prevê catálogo para ouvintes, painel administrativo para organizar o acervo e integração de pagamentos e de armazenamento.</p>
+              </details>
             </div>
           </article>
 

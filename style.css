@@ -600,7 +600,7 @@ button, a {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
 }
 
@@ -616,16 +616,6 @@ button, a {
   grid-template-columns: 1fr 1fr;
 }
 
-.project-number {
-  position: absolute;
-  z-index: 4;
-  top: 18px;
-  right: 20px;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: .75rem;
-  font-weight: 700;
-  color: rgba(255,255,255,.56);
-}
 
 .project-visual {
   position: relative;
@@ -671,7 +661,7 @@ button, a {
     linear-gradient(145deg, #102b3b, #0d172b);
 }
 
-.visual-pdf {
+.visual-archive {
   background:
     radial-gradient(circle at 72% 30%, rgba(255,94,114,.32), transparent 21%),
     linear-gradient(145deg, #3a1420, #111b2d);
@@ -1163,4 +1153,59 @@ button, a {
   height: 18px;
   display: block;
   fill: currentColor;
+}
+
+.project-card[id] {
+  scroll-margin-top: 96px;
+}
+
+.visual-content .project-cover-title {
+  color: #fff;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(1.5rem, 4vw, 2.1rem);
+  font-weight: 700;
+}
+
+.project-logo {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: clamp(64px, 12vw, 96px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  padding: 10px;
+  border-radius: 18px;
+  background: #fff;
+  z-index: 1;
+}
+
+.project-gallery {
+  display: grid;
+  place-content: center;
+  gap: 12px;
+  margin: 0;
+  padding: clamp(14px, 3vw, 32px);
+  background: var(--bg-soft);
+}
+
+.project-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.project-gallery figcaption {
+  color: var(--muted);
+  font-size: .8rem;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
